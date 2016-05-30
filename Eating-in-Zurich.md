@@ -1,0 +1,16 @@
+ - http://www.yoojis.com/standorte/bahnhofstrasse/
+   - 06.08.2013 (hacking session)
+ - http://www.paneolio.ch/
+   - 13.08.2013 (hacking session)
+ - http://www.ah-hua.ch/
+   - 20.08.2013 (hacking session)
+ - http://www.yens-restaurant.ch/
+   - 24.08.2013 (2nd birthday)
+ - http://www.negishi.ch/
+   - 04.12.2013 (hacking session)
+ - http://www.samurai7.ch/
+   - 07.01.2014 (hacking session)
+ - http://www.helvti-diner.ch/
+   - 14.01.2014 (hacking session)
+ - http://www.saigon.ch/
+   - 07.10.2014 (hacking session)
